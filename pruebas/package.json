@@ -1,0 +1,18 @@
+{
+  "name": "pruebas-selenium-inventario",
+  "version": "1.0.0",
+  "description": "Pruebas automatizadas con Selenium WebDriver (JavaScript) para el CRUD de Gestión de Inventario",
+  "scripts": {
+    "test": "mocha",
+    "test:demo": "cross-env DEMO_DELAY=800 mocha",
+    "test:headless": "cross-env HEADLESS=1 mocha"
+  },
+  "author": "Maicol Suarez",
+  "license": "MIT",
+  "devDependencies": {
+    "cross-env": "^7.0.3",
+    "mocha": "^10.7.3",
+    "mochawesome": "^7.1.3",
+    "selenium-webdriver": "^4.27.0"
+  }
+}

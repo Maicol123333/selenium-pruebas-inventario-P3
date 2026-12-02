@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Iniciar sesión</title>
+  <link rel="stylesheet" href="login.css">
+</head>
+<body>
+  <main class="shell">
+    <p class="titulo-app">Gestión de Inventario</p>
+
+    <div class="tabs" id="tabs">
+      <button type="button" class="tab activa" id="tabLogin">Iniciar sesión</button>
+      <button type="button" class="tab" id="tabRegistro">Crear cuenta</button>
+    </div>
+
+    <!-- ===== LOGIN ===== -->
+    <section class="vista activa" id="vistaLogin">
+      <h1>Iniciar sesión</h1>
+      <p class="sub">Entra con tu usuario y contraseña.</p>
+
+      <form id="formLogin" novalidate>
+        <div class="campo">
+          <label for="usuario">Usuario</label>
+          <div class="entrada">
+            <input type="text" id="usuario" name="usuario" autocomplete="off">
+          </div>
+        </div>
+
+        <div class="campo">
+          <label for="clave">Contraseña</label>
+          <div class="entrada">
+            <input type="password" id="clave" name="clave">
+            <button type="button" class="ojo" data-ojo="clave" aria-label="Mostrar contraseña">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z"/><circle cx="12" cy="12" r="3"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <button type="submit" id="btnEntrar" class="btn-main">Entrar</button>
+
+        <p id="mensajeError" class="mensaje"></p>
+      </form>
+
+      <p class="pista">Usuario de prueba: <b>admin</b> / <b>Admin123</b></p>
+    </section>
+
+    <!-- ===== REGISTRO ===== -->
+    <section class="vista" id="vistaRegistro">
+      <h1>Crear cuenta</h1>
+      <p class="sub">Regístrate para poder entrar al inventario.</p>
+
+      <form id="formRegistro" novalidate>
+        <div class="campo">
+          <label for="regUsuario">Usuario</label>
+          <div class="entrada">
+            <input type="text" id="regUsuario" autocomplete="off" maxlength="40">
+          </div>
+          <p class="ayuda" id="ayudaUsuario">De 3 a 20 caracteres: letras, números, punto o guion bajo.</p>
+        </div>
+
+        <div class="campo">
+          <label for="regClave">Contraseña</label>
+          <div class="entrada">
+            <input type="password" id="regClave" autocomplete="new-password">
+            <button type="button" class="ojo" data-ojo="regClave" aria-label="Mostrar contraseña">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z"/><circle cx="12" cy="12" r="3"/></svg>
+            </button>
+          </div>
+          <div class="fuerza" id="fuerza" data-n="0"><i></i><i></i><i></i><i></i></div>
+          <p class="fuerza-txt" id="fuerzaTxt">Entre 6 y 20 caracteres.</p>
+        </div>
+
+        <div class="campo">
+          <label for="regClave2">Confirmar contraseña</label>
+          <div class="entrada">
+            <input type="password" id="regClave2" autocomplete="new-password">
+            <button type="button" class="ojo" data-ojo="regClave2" aria-label="Mostrar contraseña">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z"/><circle cx="12" cy="12" r="3"/></svg>
+            </button>
+          </div>
+          <p class="ayuda" id="ayudaClave2"></p>
+        </div>
+
+        <button type="submit" id="btnRegistrar" class="btn-main">Crear cuenta</button>
+
+        <p id="mensajeRegistro" class="mensaje"></p>
+      </form>
+    </section>
+  </main>
+
+  <script src="login.js"></script>
+</body>
+</html>

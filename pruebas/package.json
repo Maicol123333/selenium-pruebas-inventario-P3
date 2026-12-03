@@ -1,7 +1,7 @@
 {
   "name": "pruebas-selenium-inventario",
   "version": "1.0.0",
-  "description": "Pruebas automatizadas con Selenium WebDriver (JavaScript) para el CRUD de Gestión de Inventario",
+  "description": "Pruebas con Selenium WebDriver para la app de inventario",
   "scripts": {
     "test": "mocha",
     "test:demo": "cross-env DEMO_DELAY=800 mocha",

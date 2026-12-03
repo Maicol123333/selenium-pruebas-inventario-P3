@@ -1,4 +1,4 @@
-// ---------- Configuración ----------
+// Configuración
 const USUARIO_ADMIN = 'admin';       // usuario de prueba que siempre existe
 const CLAVE_ADMIN = 'Admin123';
 
@@ -16,7 +16,7 @@ if (localStorage.getItem('sesion')) {
   window.location.href = PAGINA_INICIO;
 }
 
-// ---------- Utilidades ----------
+// Utilidades
 const $ = (id) => document.getElementById(id);
 
 // Hash SHA-256 para no guardar la contraseña en texto plano (si el navegador lo permite).
@@ -62,7 +62,7 @@ function iniciarSesion(usuario) {
   window.location.href = PAGINA_INICIO;
 }
 
-// ---------- Pestañas Entrar / Crear cuenta ----------
+// Pestañas Entrar / Crear cuenta
 const tabs = $('tabs');
 function cambiarVista(vista) {
   const esLogin = vista === 'login';
@@ -75,7 +75,7 @@ function cambiarVista(vista) {
 $('tabLogin').addEventListener('click', () => cambiarVista('login'));
 $('tabRegistro').addEventListener('click', () => cambiarVista('registro'));
 
-// ---------- Mostrar / ocultar contraseña ----------
+// Mostrar / ocultar contraseña
 document.querySelectorAll('.ojo').forEach((boton) => {
   boton.addEventListener('click', () => {
     const campo = $(boton.dataset.ojo);
@@ -86,7 +86,7 @@ document.querySelectorAll('.ojo').forEach((boton) => {
   });
 });
 
-// ---------- INICIO DE SESIÓN ----------
+// INICIO DE SESIÓN
 const formLogin = $('formLogin');
 const mensajeError = $('mensajeError');
 
@@ -125,7 +125,7 @@ formLogin.addEventListener('submit', async (e) => {
   setTimeout(() => iniciarSesion(cuenta.usuario), 350);
 });
 
-// ---------- REGISTRO ----------
+// REGISTRO
 const formRegistro = $('formRegistro');
 const mensajeRegistro = $('mensajeRegistro');
 const REGEX_USUARIO = /^[A-Za-z0-9._]+$/;
